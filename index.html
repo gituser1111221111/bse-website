@@ -8,34 +8,34 @@
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Bodoni:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/theme.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div class="draft-bar">DRAFT PREVIEW &middot; placeholder content is marked &ldquo;PLACEHOLDER&rdquo;</div>
 <header class="nav">
-  <a class="brand" href="#top"><img src="assets/logo.png" alt="" onerror="this.remove()"><span>Blue Sapphire Equities</span></a>
-  <nav>
-    <a href="#about">About</a><a href="#members">Members</a><a href="#groups">Industry Groups</a><a href="#pitches">Pitches</a>
-    <a href="#education">New Members</a><a href="#holdings">Holdings</a><a href="#team">Leadership</a><a href="#reports">Reports</a>
-  </nav>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Blue Sapphire Equities</span></a>
+  <nav><a href="#about">About</a><a href="#team">Leadership</a><a href="#members">Members</a><a href="#groups">Groups</a><a href="#pitches">Pitches</a><a href="#holdings">Holdings</a><a href="#reports">Reports</a></nav>
 </header>
 <main id="top">
   <section class="hero">
-    <p class="eyebrow" id="est"></p>
-    <h1 id="tagline"></h1>
-    <p class="lead" id="mission"></p>
-    <div class="stats" id="stats"></div>
+    <div class="hero-text">
+      <p class="tag" id="est"></p>
+      <h1 id="tagline"></h1>
+      <p class="lead" id="mission"></p>
+    </div>
+    <div class="hero-photos" id="hero-photos"></div>
   </section>
-  <section id="about" class="wrap"><h2>About the firm</h2><p class="lead dark" id="about-text"></p><div class="cards" id="pillars"></div></section>
-  <section id="members" class="wrap"><h2>Our members</h2><p class="sub" id="mem-sub"></p><div class="members" id="mem-list"></div></section>
-  <section id="groups" class="wrap alt"><h2>Industry groups</h2><p class="sub">Members research and pitch inside an industry team.</p><div id="group-tabs" class="tabs"></div><div id="group-body"></div></section>
-  <section id="pitches" class="wrap"><h2>Stock pitches by industry</h2><p class="sub">Pitches the firm has completed.</p><div id="pitch-filter" class="tabs"></div><div class="table-wrap"><table id="pitch-table"></table></div></section>
-  <section id="education" class="wrap alt"><h2>New member education</h2><p class="sub" id="edu-sub"></p><div class="cards" id="edu"></div></section>
-  <section id="holdings" class="wrap"><h2>Current holdings</h2><p class="sub" id="hold-sub"></p><div class="table-wrap"><table id="hold-table"></table></div></section>
-  <section id="team" class="wrap alt"><h2>Executive board</h2><div class="team" id="exec"></div></section>
-  <section id="reports" class="wrap"><h2>Reports</h2><ul class="reports" id="report-list"></ul></section>
+  <section class="logos" id="stats"></section>
+  <section id="about" class="split"><div><h2>Structured for collaboration.</h2></div><div><p class="big" id="about-text"></p><div class="pillars" id="pillars"></div></div></section>
+  <section id="team" class="split alt"><div><h2>Executive board</h2></div><div class="team" id="exec"></div></section>
+  <section id="members" class="split"><div><h2>Our members</h2><p class="sub" id="mem-sub"></p></div><ul class="names" id="mem-list"></ul></section>
+  <section id="groups" class="split alt"><div><h2>Industry groups</h2><p class="sub">Members research and pitch inside an industry team.</p></div><div><div id="group-tabs" class="tabs"></div><div id="group-body"></div></div></section>
+  <section id="pitches" class="split"><div><h2>Stock pitches</h2><p class="sub">Pitches the firm has completed.</p></div><div><div id="pitch-filter" class="tabs"></div><div class="table-wrap"><table id="pitch-table"></table></div></div></section>
+  <section id="education" class="split alt"><div><h2>New member education</h2><p class="sub" id="edu-sub"></p></div><div class="pillars" id="edu"></div></section>
+  <section id="holdings" class="split"><div><h2>Current holdings</h2><p class="sub" id="hold-sub"></p></div><div class="table-wrap"><table id="hold-table"></table></div></section>
+  <section id="reports" class="split alt"><div><h2>Reports</h2></div><ul class="reports" id="report-list"></ul></section>
 </main>
 <footer><img src="assets/logo.png" alt=""><p>Blue Sapphire Equities &middot; Gamma Chi chapter of Alpha Kappa Psi &middot; Miami University</p><p><a id="linkedin" href="#">LinkedIn</a></p></footer>
 <script src="js/app.js"></script>

@@ -1,14 +1,13 @@
-/* Restyle here: colors, fonts, radius. Everything else reads these variables. */
+/* Option B: modelled on LAIN's "Vale" investment-firm shots (Dribbble).
+   One saturated blue, duotone halftone photos, ruled white panels, tight grotesk. */
 :root{
-  --blue:#158FCA;        /* BSE blue (current site) */
-  --navy:#1f3a7a;        /* exec-board navy */
-  --ink:#10203f;
-  --muted:#5b6b86;
+  --blue:#158FCA;
+  --deep:#0a5f8f;
+  --ink:#0b2236;
+  --muted:#52677a;
   --bg:#ffffff;
-  --alt:#f3f7fb;
-  --line:#dbe5f0;
-  --font-body:'Inter',system-ui,sans-serif;
-  --font-head:'Libre Bodoni',Georgia,serif;
-  --radius:10px;
-  --maxw:1100px;
+  --alt:#eef5fa;
+  --line:#c9dbe8;
+  --font-body:'Inter Tight',system-ui,sans-serif;
+  --maxw:1240px;
 }
