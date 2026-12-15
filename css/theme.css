@@ -1,14 +1,17 @@
-/* Restyle here: colors, fonts, radius. Everything else reads these variables. */
+/* Restyle here: colors, fonts, radius. Everything else reads these variables.
+   Direction: editorial private-bank. Ivory paper, deep navy, BSE blue as the single accent. */
 :root{
-  --blue:#158FCA;        /* BSE blue (current site) */
-  --navy:#1f3a7a;        /* exec-board navy */
-  --ink:#10203f;
-  --muted:#5b6b86;
-  --bg:#ffffff;
-  --alt:#f3f7fb;
-  --line:#dbe5f0;
+  --blue:#158FCA;        /* BSE blue, accent only */
+  --navy:#0b1d3a;        /* deep navy */
+  --navy-2:#12305c;
+  --ink:#14213a;
+  --muted:#5f6b80;
+  --bg:#fbf9f4;          /* warm ivory paper */
+  --alt:#f1eee6;
+  --line:#ddd8cb;
+  --gold:#b08d4f;        /* hairline accent for numerals */
   --font-body:'Inter',system-ui,sans-serif;
   --font-head:'Libre Bodoni',Georgia,serif;
-  --radius:10px;
-  --maxw:1100px;
+  --radius:2px;
+  --maxw:1120px;
 }
