@@ -5,15 +5,92 @@
  "mission": "Blue Sapphire Equities' mission, \"raise voices, not hands,\" highlights our commitment to a collaborative and inclusive firm culture. Members are expected to share insights and ideas rather than defer to the majority or to authority. We believe diverse perspectives lead to better investment strategies and mitigate risk.",
  "about": "Reestablished in 2020, Blue Sapphire Equities (BSE) is Miami University's premier student-managed equity portfolio, housed within the Gamma Chi chapter of Alpha Kappa Psi. Members collaborate in industry teams to find and evaluate investments, run financial analysis, and make buy, sell, or hold decisions.",
  "pillars": [
-  {"title":"Weekly meetings","text":"Firm meetings that teach investment practice and give insight into careers in finance."},
-  {"title":"Industry teams","text":"Members research and pitch inside their industry group, then the firm votes."},
-  {"title":"New member education","text":"Every new member completes a structured program and a stock pitch of their own."},
-  {"title":"Report generation","text":"Professional-grade semester and market reports for people outside the firm."}
+  {
+   "title": "Weekly meetings",
+   "text": "Firm meetings that teach investment practice and give insight into careers in finance."
+  },
+  {
+   "title": "Industry teams",
+   "text": "Members research and pitch inside their industry group, then the firm votes."
+  },
+  {
+   "title": "New member education",
+   "text": "Every new member completes a structured program and a stock pitch of their own."
+  },
+  {
+   "title": "Report generation",
+   "text": "Professional-grade semester and market reports for people outside the firm."
+  }
  ],
  "stats": [
-  {"label":"Founded","value":"2020"},
-  {"label":"Industry groups","value":"6"},
-  {"label":"Beat S&P 500 (5-yr avg, per current site)","value":"+4% / yr"}
+  {
+   "label": "Founded",
+   "value": "2020"
+  },
+  {
+   "label": "Industry groups",
+   "value": "6"
+  },
+  {
+   "label": "Beat S&P 500 (5-yr avg, per current site)",
+   "value": "+4% / yr"
+  }
  ],
- "linkedin": "https://www.linkedin.com/company/82801759/"
+ "linkedin": "https://www.linkedin.com/company/82801759/",
+ "manifesto": {
+  "pre": "Diverse perspectives.",
+  "post": "Better investments.",
+  "photo": "assets/team/ava-zerrillo.jpg"
+ },
+ "placements": {
+  "title": "Where our members go",
+  "placeholder": true,
+  "items": [
+   "Employer logo",
+   "Employer logo",
+   "Employer logo",
+   "Employer logo",
+   "Employer logo",
+   "Employer logo",
+   "Employer logo",
+   "Employer logo"
+  ]
+ },
+ "performance": {
+  "placeholder": true,
+  "title": "Portfolio versus the S&P 500",
+  "note": "Illustrative placeholder curve. Replace with the firm's real indexed returns.",
+  "labels": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "bse": [
+   100,
+   118,
+   109,
+   131,
+   152,
+   171,
+   190
+  ],
+  "spx": [
+   100,
+   114,
+   101,
+   121,
+   138,
+   152,
+   166
+  ]
+ },
+ "cta": {
+  "headline": "Raise your voice with us.",
+  "text": "Interested in joining or partnering with the firm? Connect with us on LinkedIn.",
+  "label": "Connect on LinkedIn"
+ }
 }

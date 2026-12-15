@@ -22,17 +22,18 @@
   </nav>
 </header>
 <main id="top">
-  <section class="hero">
-    <div class="hero-text">
-      <p class="eyebrow" id="est"></p>
+  <section class="hero" id="hero">
+    <div class="gem-wrap" aria-hidden="true"><svg id="gem" viewBox="-300 -300 600 600"></svg></div>
+    <div class="hero-grid">
       <h1 id="tagline"></h1>
-      <p class="lead" id="mission"></p>
-      <p class="cta"><a class="btn solid" href="#team">Meet the team</a><a class="btn line" href="#pitches">View pitches</a></p>
+      <div class="hero-side"><p class="eyebrow" id="est"></p><p class="lead" id="mission"></p><a class="explore" href="#manifesto"><span>Explore</span><i></i></a></div>
     </div>
-    <div class="hero-art"><div class="slab"><img src="assets/logo.png" alt=""><p>Miami University<br>Gamma Chi &middot; Alpha Kappa Psi</p></div></div>
   </section>
+  <section id="manifesto" class="manifesto"><p class="mani" id="mani"></p></section>
+  <section class="trust" id="trust"><div class="trust-in"><p class="eyebrow" id="trust-title"></p><div class="marquee"><div class="track" id="trust-track"></div></div></div></section>
   <section id="about" class="band"><div class="band-in"><p class="eyebrow light">About the firm</p><p class="lede" id="about-text"></p><div class="pillars" id="pillars"></div></div></section>
   <section id="team" class="wrap"><p class="eyebrow">Executive board</p><h2>The people who run the firm</h2><div class="team" id="exec"></div></section>
+  <section id="performance" class="wrap dark perf"><p class="eyebrow">Performance</p><h2 id="perf-title"></h2><div class="chart" id="chart"></div><p class="note" id="perf-note"></p></section>
   <section id="groups" class="wrap tint"><p class="eyebrow">Industry groups</p><h2>Find your industry</h2><div class="groups"><ul class="glist" id="group-tabs"></ul><div class="gbody" id="group-body"></div></div></section>
   <section id="pitches" class="wrap"><p class="eyebrow">Stock pitches</p><h2>Pitch archive</h2><div id="pitch-filter" class="chips"></div><div class="table-wrap"><table id="pitch-table"></table></div></section>
   <section id="education" class="wrap"><p class="eyebrow">New member education</p><h2>How new members learn</h2><p class="sub" id="edu-sub"></p><div class="pitchcards" id="edu"></div></section>
@@ -40,7 +41,8 @@
   <section id="members" class="wrap"><p class="eyebrow">Members</p><h2>Our members</h2><p class="sub" id="mem-sub"></p><ul class="names" id="mem-list"></ul></section>
   <section id="reports" class="wrap tint"><p class="eyebrow">Reports</p><h2>Semester and market reports</h2><ul class="reports" id="report-list"></ul></section>
 </main>
-<footer><img src="assets/logo.png" alt=""><div><p>BLUE SAPPHIRE EQUITIES</p><p class="dim">Gamma Chi chapter of Alpha Kappa Psi &middot; Miami University</p></div><p><a id="linkedin" href="#">LinkedIn</a></p></footer>
+<section class="cta-band" id="cta"><h2 id="cta-head"></h2><p id="cta-text"></p><a class="btn solid" id="linkedin" href="#"></a></section>
+<footer><img src="assets/logo.png" alt=""><div><p>BLUE SAPPHIRE EQUITIES</p><p class="dim">Gamma Chi chapter of Alpha Kappa Psi &middot; Miami University</p></div><p class="dim">Draft preview &middot; not indexed</p></footer>
 <script src="js/app.js"></script>
 </body>
 </html>

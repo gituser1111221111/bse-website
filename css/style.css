@@ -12,23 +12,15 @@ a{color:var(--blue)}
 .nav .primary a{color:#fff;text-decoration:none;font-size:11.5px;font-weight:600}
 .nav .secondary{display:flex;gap:20px}.nav .secondary a{color:#aeb8c2;text-decoration:none;font-size:14px}
 .nav a:hover{color:var(--blue)}
-/* hero: Purdue pattern */
-.hero{background:var(--ink);color:#fff;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:110px max(28px,calc((100vw - var(--maxw))/2)) 110px}
+/* hero */
 .eyebrow{display:flex;align-items:center;gap:14px;color:var(--blue);font-size:12px;font-weight:600;margin:0 0 22px}
 .eyebrow:before{content:"";width:40px;height:1px;background:currentColor}
 .eyebrow.light{color:#fff}
-.hero h1{font-family:var(--font-head);font-weight:500;font-size:clamp(56px,7.6vw,112px);line-height:.95;margin:0 0 28px;letter-spacing:-.015em}
-.hero h1 em{font-style:italic;color:var(--blue);font-weight:500}
 .lead{max-width:52ch;color:#c4ccd4;margin:0 0 34px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin:0}
 .btn{display:inline-block;padding:14px 22px;font-size:12px;font-weight:600;text-decoration:none;border:1px solid var(--blue)}
 .btn.solid{background:var(--blue);color:#fff}.btn.solid:hover{background:#fff;color:var(--ink);border-color:#fff}
 .btn.line{color:#fff;border-color:#4b5763}.btn.line:hover{border-color:#fff}
-.hero-art{display:flex;justify-content:center}
-/* hero art: logo mark on a blue vertical rule, no box */
-.slab{display:flex;flex-direction:column;gap:26px;align-items:flex-start;padding-left:44px;border-left:2px solid var(--blue)}
-.slab img{width:240px}
-.slab p{margin:0;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;line-height:1.9;color:#aeb8c2}
 section.wrap{padding:104px max(28px,calc((100vw - var(--maxw))/2))}
 section.tint{background:var(--tint)}
 h2{font-family:var(--font-head);font-weight:500;font-size:clamp(36px,4.2vw,56px);line-height:1.02;margin:0 0 40px;letter-spacing:-.01em}
@@ -91,4 +83,55 @@ footer{background:var(--ink);color:#fff;display:flex;gap:24px;align-items:center
 footer img{height:48px}footer p{margin:0;font-size:12px;font-weight:600}.dim{color:#7c8793;letter-spacing:0!important;text-transform:none!important;font-weight:400!important;font-size:14px!important;margin-top:4px!important}
 footer a{color:#fff;font-size:14px}
 .empty{color:var(--muted);font-style:italic}
-@media(max-width:960px){.hero{grid-template-columns:1fr;padding:64px 28px}.hero-art{display:none}.band-in{grid-template-columns:1fr;gap:32px}.nav .secondary{display:none}.nav .primary{border:0;margin:0;padding:0;gap:16px;flex-wrap:wrap}.brand span{display:none}.team{grid-template-columns:repeat(2,1fr)}.groups{grid-template-columns:1fr;gap:32px}.glist li{font-size:26px}section.wrap,.band{padding-top:64px;padding-bottom:64px}.tk{font-size:22px;width:70px}.dt{display:none}th:nth-child(4){display:none}}
+@media(max-width:960px){.hero{grid-template-columns:1fr;padding:64px 28px}.band-in{grid-template-columns:1fr;gap:32px}.nav .secondary{display:none}.nav .primary{border:0;margin:0;padding:0;gap:16px;flex-wrap:wrap}.brand span{display:none}.team{grid-template-columns:repeat(2,1fr)}.groups{grid-template-columns:1fr;gap:32px}.glist li{font-size:26px}section.wrap,.band{padding-top:64px;padding-bottom:64px}.tk{font-size:22px;width:70px}.dt{display:none}th:nth-child(4){display:none}}
+
+/* ---- round 3: immersive hero, manifesto, trust, performance, CTA ---- */
+.hero{position:relative;background:radial-gradient(120% 90% at 78% 40%,#0d2b45 0,#0b0f14 62%);color:#fff;min-height:max(820px,calc(100svh - 100px));display:flex;align-items:flex-end;overflow:hidden;padding:0 max(28px,calc((100vw - var(--maxw))/2)) 64px}
+.gem-wrap{position:absolute;right:max(4vw,24px);top:10px;width:min(40vw,540px);aspect-ratio:1}
+.gem-wrap svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 30px 80px rgba(21,143,202,.35))}
+#gemg{transition:transform .5s ease-out;transform-origin:center}
+.f{animation:glint 7s ease-in-out infinite}
+@keyframes glint{0%,100%{opacity:1}50%{opacity:.78}}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:end;width:100%}
+.hero h1{font-family:var(--font-head);font-weight:500;font-size:clamp(60px,9vw,148px);line-height:.9;margin:0;letter-spacing:-.025em;max-width:9ch;text-shadow:0 2px 40px rgba(11,15,20,.6);animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 em{font-style:italic;color:#7cc9ee;font-weight:500}
+.hero-side{max-width:380px;padding-bottom:10px;animation:rise 1.1s .25s cubic-bezier(.2,.7,.2,1) both}
+.hero .eyebrow{color:#7cc9ee;margin-bottom:18px}
+.lead{color:#c4ccd4;margin:0 0 30px;font-size:15px}
+.explore{display:inline-flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.explore i{display:block;width:56px;height:1px;background:#fff;position:relative;transition:width .3s}
+.explore:hover i{width:92px}.explore:hover{color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.manifesto{background:#fff;padding:140px max(28px,calc((100vw - var(--maxw))/2)) 120px}
+.mani{font-family:var(--font-head);font-weight:500;font-size:clamp(44px,7.4vw,118px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;margin:0;max-width:19ch}
+.mani .pill{display:inline-block;vertical-align:middle;width:1.9em;height:.78em;border-radius:999px;overflow:hidden;margin:0 .1em;position:relative;top:-.06em;background:var(--blue)}
+.mani .pill img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) contrast(1.05);mix-blend-mode:multiply}
+.trust{background:#fff;border-top:1px solid var(--line);padding:34px 0 38px;overflow:hidden}
+.trust-in{padding:0}
+.trust .eyebrow{color:var(--muted);padding:0 max(28px,calc((100vw - var(--maxw))/2));margin-bottom:22px}
+.trust .eyebrow:before{width:9px;height:9px;background:var(--blue)}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:56px;width:max-content;animation:slide 40s linear infinite}
+.logo-ph{font-family:var(--font-head);font-size:26px;color:#a5afb9;white-space:nowrap;border:1px dashed #cfd6dd;padding:8px 26px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.band{padding-top:120px;padding-bottom:120px}
+.perf{background:var(--ink);color:#fff}
+.perf h2{color:#fff}.perf .eyebrow{color:#7cc9ee}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart .gl{stroke:#26303a;stroke-width:1}.chart .xl{fill:#7c8793;font-size:13px;letter-spacing:.1em}
+.chart .ln{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.chart .bse{stroke:var(--blue)}.chart .spx{stroke:#7c8793;stroke-width:2;stroke-dasharray:1}
+.chart.draw .ln{animation:dr 2.2s cubic-bezier(.4,0,.2,1) forwards}.chart.draw .spx{animation-delay:.2s}
+@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.legend{display:flex;gap:28px;margin-top:20px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#aeb8c2}
+.legend .k:before{content:"";display:inline-block;width:26px;height:3px;margin-right:10px;vertical-align:middle;background:var(--blue)}
+.legend .k.spx:before{background:#7c8793;height:2px}
+.perf .note{color:#7c8793;font-size:13px;margin-top:22px;max-width:70ch}
+.cta-band{background:var(--blue);color:#fff;padding:140px max(28px,calc((100vw - var(--maxw))/2));text-align:left}
+.cta-band h2{font-size:clamp(52px,8vw,128px);line-height:.92;max-width:11ch;margin:0 0 28px}
+.cta-band p{max-width:46ch;margin:0 0 34px;font-size:18px}
+.cta-band .btn.solid{background:#fff;color:var(--ink);border-color:#fff}.cta-band .btn.solid:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track,.f,.hero h1,.hero-side{animation:none}.chart .ln{stroke-dashoffset:0}}
+@media(max-width:960px){.hero{min-height:auto;padding:0 28px 48px;min-height:640px}.hero{flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:0}.gem-wrap{position:relative;width:78vw;right:auto;top:auto;margin:28px auto 24px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{font-size:clamp(56px,17vw,96px)}.manifesto{padding:80px 28px}.mani{font-size:clamp(36px,11vw,64px)}.cta-band{padding:80px 28px}}

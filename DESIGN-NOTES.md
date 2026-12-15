@@ -11,3 +11,15 @@
 | Michigan MBEF, umichmbef.org | screenshot, branding | Student-fund conventions: Leadership, Current Members, Pitch Competition, Resources, Recruit pages; EB Garamond. |
 | Dribbble "investment firm website" (LAIN Vale, Hatypo, Novarc) | browser | Duotone halftone photos and single saturated blue (Vale), considered. |
 | 21st.dev "Interactive Image Accordion" (minhxthanh) | page | Row of photo panels that expand on hover/focus; used for the exec team. |
+
+## Round 3: premium pass (brief, audit, sources)
+Brief for a top-tier investment site: image-led hero, huge restrained typography, one strong statement, trust signals (where people go), proof of performance, a closing call to action, subtle scroll motion.
+Audit of round 2: no immersive hero, flat type scale, no trust strip, no performance visual, no motion, weak ending.
+Sources and what was taken:
+- Topology (topology.vc, One Page Love): art hero, huge headline bottom-left, small descriptor right, "Explore" cue.
+- Celeres (celeresinvestments.com, Awwwards HM): giant caps serif statement with a photo pill inline -> manifesto.
+- 73 Strings (73strings.com, Awwwards HM): "Trusted by" strip with blue-square eyebrow -> "Where our members go" marquee (placeholder logos).
+- Parable (parablevc.com): saturated blue brand surface, big serif -> blue closing CTA.
+- Vuna Partners: stacked statement with progressive reveal -> scroll-reveal motion.
+- Purdue SMIF / Adjuvant: benchmark vs S&P section -> performance chart (placeholder data).
+Hero art is a generated faceted sapphire echoing the logo (no stock imagery exists yet).
