@@ -10,7 +10,7 @@ function tabs(el,items,onPick){
   onPick(items[0]);
 }
 (async()=>{
-  const [site,groups,exec,pitches,nm,hold,reports]=await Promise.all(['site','groups','exec','pitches','new-member-pitches','holdings','reports'].map(get));
+  const [site,mem,groups,exec,pitches,nm,hold,reports]=await Promise.all(['site','members','groups','exec','pitches','new-member-pitches','holdings','reports'].map(get));
   const gname=Object.fromEntries(groups.groups.map(g=>[g.id,g.name]));
   $('#est').textContent='est. '+site.est;
   $('#tagline').textContent=site.tagline;
@@ -18,10 +18,13 @@ function tabs(el,items,onPick){
   $('#stats').innerHTML=site.stats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('');
   $('#about-text').textContent=site.about;
   $('#pillars').innerHTML=site.pillars.map(p=>`<div class="card"><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></div>`).join('');
+  const ms=[...mem.members].sort((a,b)=>a.name.localeCompare(b.name));
+  $('#mem-sub').textContent=ms.length+' active members.';
+  $('#mem-list').innerHTML=ms.map(m=>`<div class="member"><div class="avatar">${esc(initials(m.name))}</div><div>${esc(m.name)}${m.partialName?' <span class="flag">last name?</span>':''}</div></div>`).join('');
   $('#linkedin').href=site.linkedin;
 
   tabs($('#group-tabs'),groups.groups.map(g=>({label:g.name+' ('+g.members.length+')',g})),({g})=>{
-    $('#group-body').innerHTML=`<p>${esc(g.blurb)}${g.confirmed?'':' <span class="flag">group not confirmed</span>'}</p>
+    $('#group-body').innerHTML=`<p><span class="flag">PLACEHOLDER split: real group assignments not yet provided</span> ${esc(g.blurb)}${g.confirmed?'':' <span class="flag">group not confirmed</span>'}</p>
       <div class="members">${g.members.map(m=>`<div class="member"><div class="avatar">${esc(initials(m.name))}</div><div>${esc(m.name)}${m.partialName?' <span class="flag">last name?</span>':''}<small>${esc(m.role)}</small></div></div>`).join('')}</div>
       <p class="sub" style="margin-top:14px">${esc(groups._note)}</p>`;
   });
