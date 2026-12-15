@@ -1,0 +1,9 @@
+{"_note":"PLACEHOLDER holdings. Ryan will supply the real list. Remove 'placeholder' flags when real.",
+ "asOf":"PLACEHOLDER DATE","placeholder":true,
+ "holdings":[
+  {"ticker":"AAAA","company":"Placeholder Industrial Co.","industry":"industrials","weight":"--%","entry":"--"},
+  {"ticker":"BBBB","company":"Placeholder Staples Co.","industry":"consumer-staples","weight":"--%","entry":"--"},
+  {"ticker":"CCCC","company":"Placeholder Tech Co.","industry":"technology","weight":"--%","entry":"--"},
+  {"ticker":"DDDD","company":"Placeholder Energy Co.","industry":"energy-utilities","weight":"--%","entry":"--"},
+  {"ticker":"EEEE","company":"Placeholder Health Co.","industry":"healthcare","weight":"--%","entry":"--"}
+ ]}

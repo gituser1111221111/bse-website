@@ -1,0 +1,9 @@
+{"_note":"ALL PLACEHOLDER. Replace with real completed pitches. 'industry' must match a group id in groups.json.",
+ "pitches":[
+  {"ticker":"AAAA","company":"Placeholder Industrial Co.","industry":"industrials","date":"2025-09","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
+  {"ticker":"BBBB","company":"Placeholder Staples Co.","industry":"consumer-staples","date":"2025-10","rec":"Hold","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
+  {"ticker":"CCCC","company":"Placeholder Tech Co.","industry":"technology","date":"2025-10","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
+  {"ticker":"DDDD","company":"Placeholder Energy Co.","industry":"energy-utilities","date":"2025-11","rec":"Sell","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
+  {"ticker":"EEEE","company":"Placeholder Health Co.","industry":"healthcare","date":"2025-11","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
+  {"ticker":"FFFF","company":"Placeholder Sixth-Group Co.","industry":"group-6","date":"2025-12","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""}
+ ]}

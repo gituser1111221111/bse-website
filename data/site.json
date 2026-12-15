@@ -1,0 +1,19 @@
+{
+ "name": "Blue Sapphire Equities",
+ "tagline": "Raise voices, not hands.",
+ "est": 2020,
+ "mission": "Blue Sapphire Equities' mission, \"raise voices, not hands,\" highlights our commitment to a collaborative and inclusive firm culture. Members are expected to share insights and ideas rather than defer to the majority or to authority. We believe diverse perspectives lead to better investment strategies and mitigate risk.",
+ "about": "Reestablished in 2020, Blue Sapphire Equities (BSE) is Miami University's premier student-managed equity portfolio, housed within the Gamma Chi chapter of Alpha Kappa Psi. Members collaborate in industry teams to find and evaluate investments, run financial analysis, and make buy, sell, or hold decisions.",
+ "pillars": [
+  {"title":"Weekly meetings","text":"Firm meetings that teach investment practice and give insight into careers in finance."},
+  {"title":"Industry teams","text":"Members research and pitch inside their industry group, then the firm votes."},
+  {"title":"New member education","text":"Every new member completes a structured program and a stock pitch of their own."},
+  {"title":"Report generation","text":"Professional-grade semester and market reports for people outside the firm."}
+ ],
+ "stats": [
+  {"label":"Founded","value":"2020"},
+  {"label":"Industry groups","value":"6"},
+  {"label":"Beat S&P 500 (5-yr avg, per current site)","value":"+4% / yr"}
+ ],
+ "linkedin": "https://www.linkedin.com/company/82801759/"
+}
