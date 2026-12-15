@@ -44,3 +44,4 @@ th{background:var(--alt);color:var(--navy);font-weight:600}
 footer{background:var(--navy);color:#cfe0f5;text-align:center;padding:40px 24px;font-size:14px}
 footer img{height:44px;filter:brightness(1.2)}footer a{color:#fff}
 .empty{color:var(--muted);font-style:italic}
+.avatar.big{width:140px;height:140px;font-size:40px;margin:0 auto;border:3px solid var(--blue)}

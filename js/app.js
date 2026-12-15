@@ -41,6 +41,6 @@ function tabs(el,items,onPick){
   $('#hold-sub').innerHTML='As of '+esc(hold.asOf)+(hold.placeholder?' <span class="flag">placeholder data</span>':'');
   table($('#hold-table'),['Ticker','Company','Industry','Weight','Entry'],hold.holdings.map(h=>`<tr><td><b>${esc(h.ticker)}</b></td><td>${esc(h.company)}</td><td>${esc(gname[h.industry])}</td><td>${esc(h.weight)}</td><td>${esc(h.entry)}</td></tr>`));
 
-  $('#exec').innerHTML=exec.exec.map(e=>`<div><img src="${esc(e.photo)}" alt="${esc(e.name)}"><h3>${esc(e.name)}</h3><p>${esc(e.title)}</p></div>`).join('');
+  $('#exec').innerHTML=exec.exec.map(e=>`<div><img src="${esc(e.photo)}" alt="" onerror="this.outerHTML='<div class=&quot;avatar big&quot;>${esc(initials(e.name))}</div>'"><h3>${esc(e.name)}</h3><p>${esc(e.title)}</p></div>`).join('');
   $('#report-list').innerHTML=reports.reports.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)} &rarr;</a></li>`).join('');
 })();
