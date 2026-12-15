@@ -1,14 +1,15 @@
-/* Restyle here: colors, fonts, radius. Everything else reads these variables. */
+/* Combined design. Pieces: Purdue SMIF (hero, stats, type), Oaktree (nav, italic emphasis),
+   Chicago Booth IMG (about block), 21st.dev image accordion (team), Adjuvant (hairline tables).
+   See DESIGN-NOTES.md. */
 :root{
-  --blue:#158FCA;        /* BSE blue (current site) */
-  --navy:#1f3a7a;        /* exec-board navy */
-  --ink:#10203f;
-  --muted:#5b6b86;
+  --blue:#158FCA;
+  --ink:#0b0f14;
+  --ink-2:#141a21;
+  --muted:#5b6672;
   --bg:#ffffff;
-  --alt:#f3f7fb;
-  --line:#dbe5f0;
-  --font-body:'Inter',system-ui,sans-serif;
-  --font-head:'Libre Bodoni',Georgia,serif;
-  --radius:10px;
-  --maxw:1100px;
+  --tint:#f3f5f7;
+  --line:#dde2e7;
+  --font-body:'IBM Plex Sans',system-ui,sans-serif;
+  --font-head:'Cormorant Garamond',Georgia,serif;
+  --maxw:1180px;
 }
