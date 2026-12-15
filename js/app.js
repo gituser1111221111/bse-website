@@ -13,19 +13,19 @@ function tabs(el,items,onPick){
   const [site,mem,groups,exec,pitches,nm,hold,reports]=await Promise.all(['site','members','groups','exec','pitches','new-member-pitches','holdings','reports'].map(get));
   const gname=Object.fromEntries(groups.groups.map(g=>[g.id,g.name]));
   $('#est').textContent='est. '+site.est;
-  $('#tagline').textContent=site.tagline;
+  $('#tagline').innerHTML=esc(site.tagline).replace('voices','<span class="circle">voices<svg viewBox="0 0 200 80" preserveAspectRatio="none"><path d="M22 48C10 22 70 4 118 7c52 3 84 20 76 41-8 22-70 30-126 24C28 68 6 58 12 42c4-12 30-24 70-30"/></svg></span>');
   $('#mission').textContent=site.mission;
   $('#stats').innerHTML=site.stats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('');
   $('#about-text').textContent=site.about;
   $('#pillars').innerHTML=site.pillars.map(p=>`<div class="card"><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></div>`).join('');
   const ms=[...mem.members].sort((a,b)=>a.name.localeCompare(b.name));
   $('#mem-sub').textContent=ms.length+' active members.';
-  $('#mem-list').innerHTML=ms.map(m=>`<div class="member"><div class="avatar">${esc(initials(m.name))}</div><div>${esc(m.name)}${m.partialName?' <span class="flag">last name?</span>':''}</div></div>`).join('');
+  $('#mem-list').innerHTML=ms.map(m=>`<li>${esc(m.name)}${m.partialName?' <span class="flag">last name?</span>':''}</li>`).join('');
   $('#linkedin').href=site.linkedin;
 
   tabs($('#group-tabs'),groups.groups.map(g=>({label:g.name+' ('+g.members.length+')',g})),({g})=>{
     $('#group-body').innerHTML=`<p><span class="flag">PLACEHOLDER split: real group assignments not yet provided</span> ${esc(g.blurb)}${g.confirmed?'':' <span class="flag">group not confirmed</span>'}</p>
-      <div class="members">${g.members.map(m=>`<div class="member"><div class="avatar">${esc(initials(m.name))}</div><div>${esc(m.name)}${m.partialName?' <span class="flag">last name?</span>':''}<small>${esc(m.role)}</small></div></div>`).join('')}</div>
+      <ul class="names">${g.members.map(m=>`<li>${esc(m.name)}${m.partialName?' <span class="flag">last name?</span>':''}<small>${esc(m.role)}</small></li>`).join('')}</ul>
       <p class="sub" style="margin-top:14px">${esc(groups._note)}</p>`;
   });
 
@@ -41,6 +41,6 @@ function tabs(el,items,onPick){
   $('#hold-sub').innerHTML='As of '+esc(hold.asOf)+(hold.placeholder?' <span class="flag">placeholder data</span>':'');
   table($('#hold-table'),['Ticker','Company','Industry','Weight','Entry'],hold.holdings.map(h=>`<tr><td><b>${esc(h.ticker)}</b></td><td>${esc(h.company)}</td><td>${esc(gname[h.industry])}</td><td>${esc(h.weight)}</td><td>${esc(h.entry)}</td></tr>`));
 
-  $('#exec').innerHTML=exec.exec.map(e=>`<div><img src="${esc(e.photo)}" alt="" onerror="this.outerHTML='<div class=&quot;avatar big&quot;>${esc(initials(e.name))}</div>'"><h3>${esc(e.name)}</h3><p>${esc(e.title)}</p></div>`).join('');
-  $('#report-list').innerHTML=reports.reports.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)} &rarr;</a></li>`).join('');
+  $('#exec').innerHTML=exec.exec.map(e=>`<div><img src="${esc(e.photo)}" alt="${esc(e.name)}" onerror="this.outerHTML='<div class=&quot;ph&quot;>${esc(initials(e.name))}</div>'"><div class="cap"><h3>${esc(e.name)}</h3><p>${esc(e.title)}</p></div></div>`).join('');
+  $('#report-list').innerHTML=reports.reports.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span>${esc(r.title)}</span><span>&rarr;</span></a></li>`).join('');
 })();

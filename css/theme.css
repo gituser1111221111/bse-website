@@ -1,14 +1,12 @@
-/* Restyle here: colors, fonts, radius. Everything else reads these variables. */
+/* Option A: modelled on Sequoia Capital's site. Warm paper, serif statement type,
+   mono uppercase labels, square corners, hand-drawn circle on one word. */
 :root{
-  --blue:#158FCA;        /* BSE blue (current site) */
-  --navy:#1f3a7a;        /* exec-board navy */
-  --ink:#10203f;
-  --muted:#5b6b86;
-  --bg:#ffffff;
-  --alt:#f3f7fb;
-  --line:#dbe5f0;
-  --font-body:'Inter',system-ui,sans-serif;
-  --font-head:'Libre Bodoni',Georgia,serif;
-  --radius:10px;
-  --maxw:1100px;
+  --blue:#158FCA;
+  --ink:#111111;
+  --muted:#6b6a66;
+  --bg:#faf6ee;
+  --line:#cfc9bb;
+  --font-body:'Newsreader',Georgia,serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,monospace;
+  --maxw:1400px;
 }
