@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+:root{--ink:#080f1c;--paper:#f5efe6;--blue:#158FCA;--serif:"Bodoni Moda",Georgia,serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.55 Manrope,Arial,sans-serif}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:.25em}
+h1,h2{font:400 clamp(3rem,7vw,9rem)/1.05 var(--serif);letter-spacing:-.06em;margin:0 0 .45em}h2{font-size:clamp(2rem,4vw,5rem)}
+.wrap{width:90%;margin:auto;padding:5vw 0 8vw}
+.micro{font:800 11px/1.55 Manrope,sans-serif;letter-spacing:.19em;text-transform:uppercase}
+.skip{position:absolute;top:-100px;background:white;padding:12px;z-index:10}.skip:focus{top:0}
+.bar,header,footer,.brand,header nav{display:flex;align-items:center}
+.bar{padding:5px 4%;justify-content:space-between;font-size:10px}
+header,footer{background:var(--ink);color:var(--paper);padding:2vw 4%;gap:3vw;position:relative}
+.brand{font:400 clamp(17px,1.65vw,32px)/1.08 var(--serif);letter-spacing:.055em;text-transform:uppercase;gap:1vw;width:14em;flex:none}
+.brand img{width:2.55em}
+.intro{border-left:1px solid #ffffff70;padding-left:2vw;max-width:230px;font-size:10px}
+header nav{margin-left:auto;gap:2.6vw}
+summary{cursor:pointer;list-style:none;padding:15px 0}summary::-webkit-details-marker{display:none}
+summary i{display:block;width:31px;height:1px;background:currentColor;margin:8px 0}
+#menu div{position:absolute;right:0;top:100%;z-index:5;background:var(--ink);padding:1rem 4vw 3rem;width:min(100%,490px)}
+#menu a{display:block;font:24px var(--serif);border-top:1px solid #ffffff50;padding:9px}
+footer{flex-wrap:wrap;padding-block:5vw}footer nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 3vw;font-size:14px}footer p{width:100%;border-top:1px solid #ffffff55;padding-top:20px;font-size:13px}
+@media(max-width:1080px){.intro{display:none}}
+@media(max-width:780px){header nav{display:none}header{justify-content:space-between;padding-block:15px}.brand{gap:10px}footer nav{grid-template-columns:1fr 1fr}footer{gap:30px;padding:40px 5%}.wrap{padding-block:40px}}

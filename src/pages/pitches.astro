@@ -1,0 +1,54 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Research from '../components/Research.astro'
+import Pitch from '../components/Pitch.astro'
+import l from '../../data/research.json'
+import data from '../../data/pitches.json'
+import {groups} from '../../data/groups.json'
+const ordered=[...data.pitches].sort((a,b)=>b.date.localeCompare(a.date))
+---
+<Layout title={l.titles.pitches}>
+  <Research section="pitches" sample={data.placeholder}>
+    <div id="filters" hidden>
+      <label>{l.industry}<select id="industry">
+        <option value="">{l.all}</option>
+        {groups.map(g=><option value={g.id}>{g.confirmed?g.name:l.pending}</option>)}
+      </select></label>
+      <label>{l.rating}<select id="rating">
+        <option value="">{l.any}</option>
+        {l.ratings.map(r=><option value={r}>{r}</option>)}
+      </select></label>
+      <button type="button">{l.clear}</button>
+    </div>
+    <p role="status" id="empty" hidden>{l.empty}</p>
+    {ordered.map(pitch=><Pitch pitch={pitch}/>)}
+  </Research>
+</Layout>
+<style>
+#filters:not([hidden]){display:flex;flex-wrap:wrap;gap:1.25rem;align-items:end;padding-block:1rem 2rem;border-bottom:1px solid currentColor}
+label{display:grid;gap:.5rem;font-size:.88rem}
+select,button{font:inherit;color:inherit;background:transparent;border:none;border-bottom:1px solid currentColor;padding:.7rem 0;cursor:pointer;min-height:44px}
+button{border:0;text-decoration:underline;text-underline-offset:.3em}
+:global(article[data-rec][hidden]){display:none!important}
+</style>
+<script>
+  const filters=document.querySelector<HTMLElement>('#filters')!
+  const industry=filters.querySelector<HTMLSelectElement>('#industry')!
+  const rating=filters.querySelector<HTMLSelectElement>('#rating')!
+  const rows=document.querySelectorAll<HTMLElement>('article[data-rec]')
+  function update(){
+    let count=0
+    for(const row of rows){
+      row.hidden=!!((industry.value && industry.value!==row.dataset.industry)||(rating.value && rating.value!==row.dataset.rec))
+      if(!row.hidden) count++
+    }
+    document.querySelector<HTMLElement>('#empty')!.hidden=count>0
+  }
+  filters.hidden=false
+  filters.addEventListener('change',update)
+  filters.querySelector('button')!.addEventListener('click',()=>{
+    industry.value=rating.value=''
+    update()
+  })
+  update()
+</script>

@@ -1,0 +1,27 @@
+---
+import labels from '../../data/research.json'
+const { section, sample = false } = Astro.props as {section: keyof typeof labels.titles, sample?: boolean}
+---
+<div class="wrap library">
+  <h1>{labels.titles[section]}</h1>
+  <p class="intro">{labels.descriptions[section]}</p>
+  <nav aria-label={labels.navigation}>
+    {Object.entries(labels.titles).map(([path,title])=><a href={`/${path}/`} aria-current={section===path?'page':undefined}>{title}</a>)}
+  </nav>
+  {sample && section !== 'reports' && <p class="notice">{labels.samples[section]}</p>}
+  <slot/>
+</div>
+<style>
+.library {padding-block:clamp(3rem,7vw,7rem);overflow-wrap:anywhere}
+.intro{max-width:52ch;font-size:clamp(1.05rem,1.5vw,1.35rem);line-height:1.5;margin:1.5rem 0 3rem}
+nav{display:flex;gap:.75rem 2rem;flex-wrap:wrap;margin-bottom:2.25rem;border-bottom:1px solid currentColor}
+nav a{padding:.7rem 0;text-decoration:none;color:inherit;border-bottom:4px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--blue)}
+.notice{padding:.75rem 1rem;border-left:4px solid var(--blue);background:#158fca16;line-height:1.55;margin:1.75rem 0}
+.library :global(.meta){font:600 .72rem/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em}
+.library :global(.record){display:grid;grid-template-columns:12% 46% 26% 16%;align-items:baseline;row-gap:.65rem;padding:1.6rem 0;border-bottom:1px solid #8888}
+.library :global(.record > *){padding-right:.75rem}
+.library :global(.subject){font:normal clamp(1.4rem,2.25vw,2.6rem)/1.15 Georgia,serif;letter-spacing:-.035em;margin:0}
+.library :global(.record p){grid-column:2/-1;margin:0;line-height:1.6}
+@media(max-width:760px){.library :global(.record){grid-template-columns:1fr auto}.library :global(.subject){grid-row:2;grid-column:1/-1}.library :global(.record p){grid-column:1/-1}.library :global(.record > :nth-child(4)){grid-row:1;grid-column:2}nav{gap:.25rem 1.25rem;font-size:.9rem}}
+</style>

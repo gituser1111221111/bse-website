@@ -1,6 +1,25 @@
-{"_note":"ALL PLACEHOLDER. One entry per new member: the stock pitch they completed during new member education. Serves as a study library for everyone.",
- "class":"Fall 2026 (placeholder)",
- "pitches":[
-  {"member":"Placeholder New Member 1","ticker":"AAAA","company":"Placeholder Co.","industry":"technology","rec":"Buy","takeaway":"Placeholder: what this pitch teaches (e.g. how to build a DCF).","link":""},
-  {"member":"Placeholder New Member 2","ticker":"BBBB","company":"Placeholder Co.","industry":"healthcare","rec":"Hold","takeaway":"Placeholder: what this pitch teaches.","link":""}
- ]}
+{
+  "_note": "ALL PLACEHOLDER. One entry per new member: the stock pitch they completed during new member education. Serves as a study library for everyone.",
+  "class": "Fall 2026",
+  "pitches": [
+    {
+      "member": "Sample analyst 1",
+      "ticker": "AAAA",
+      "company": "Sample technology company",
+      "industry": "technology",
+      "rec": "Buy",
+      "takeaway": "Estimate the value of a business from its future cash flows.",
+      "link": ""
+    },
+    {
+      "member": "Sample analyst 2",
+      "ticker": "BBBB",
+      "company": "Sample healthcare company",
+      "industry": "healthcare",
+      "rec": "Hold",
+      "takeaway": "Compare a company’s margins with those of its peers.",
+      "link": ""
+    }
+  ],
+  "placeholder": true
+}

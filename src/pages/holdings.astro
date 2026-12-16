@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Research from '../components/Research.astro'
+import l from '../../data/research.json'
+import data from '../../data/holdings.json'
+import {groups} from '../../data/groups.json'
+---
+<Layout title={l.titles.holdings}>
+  <Research section="holdings" sample={data.placeholder}>
+    <p class="meta">{l.asOf} · {data.asOf}</p>
+    <table>
+      <thead><tr><th>{l.company}</th><th>{l.industry}</th><th>{l.weight}</th><th>{l.entry}</th></tr></thead>
+      <tbody>{data.holdings.map(h=>{
+        const group=groups.find(g=>g.id===h.industry)
+        return <tr><th scope="row"><strong>{h.ticker}</strong> {h.company}</th><td>{group?.confirmed?group.name:l.pending}</td><td>{h.weight}</td><td>{h.entry}</td></tr>
+      })}</tbody>
+    </table>
+  </Research>
+</Layout>
+<style>
+table{width:100%;border-collapse:collapse;text-align:left;margin-top:2rem;font-variant-numeric:tabular-nums}
+td,th{font-weight:400;border-bottom:1px solid #8888;padding:1.25rem .5rem 1.25rem 0}
+thead th{border-color:currentColor;font-size:.9em}
+td:nth-last-child(-n+2),thead th:nth-last-child(-n+2){text-align:right}
+strong{display:block;font:normal 1.65em Georgia,serif;margin-bottom:.3rem}
+@media(max-width:620px){table{font-size:.82rem}th:first-child{width:37%}td,th{padding-right:.35rem}thead th{white-space:nowrap}}
+</style>

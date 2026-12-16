@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro'
+import {Image} from 'astro:assets'
+import photo from '../seminar.png'
+import s from '../../data/site.json'
+import roster from '../../data/members.json'
+const [a,b,c]=s.tagline.split(/ (.*?,) /)
+---
+<Layout>
+<section class="hero">
+<h1><span>{a} <em>{b}</em></span> <strong>{c}</strong></h1>
+<Image src={photo} alt={s.alt} loading="eager" quality={85} widths={[900,1600,2172]} sizes="100vw"/>
+</section>
+<section class="debut">
+<h2>{s.title.split(' ')[0]}<br/><em>{s.title.split(' ')[1]}</em></h2>
+<p>{s.lead}</p>
+<div><div class="micro">{s.index}</div>{['reports','pitches','new-member-pitches','holdings'].map(k=><a href={'/'+k+'/'}>{s.nav[k]} <span>→</span></a>)}</div>
+</section>
+<section class="wrap inside"><div><h2>{s.work}</h2><p>{s.about}</p><p>{s.mission}</p><a href="/team/">{s.nav.team} ↗</a>　<a href="/recruiting/">{s.nav.recruiting} ↗</a></div>
+<div>{s.pillars.map(x=><details><summary>{x.title}</summary><p>{x.text}</p></details>)}</div>
+<aside>{[...s.stats,{value:roster.members.length,label:s.members}].map(x=><div><span>{x.value}</span> {x.label}</div>)}</aside></section>
+</Layout>
+<style>
+.hero{background:var(--ink);color:var(--paper);padding-top:2vw;overflow:hidden}
+h1{margin:0;text-transform:uppercase;padding:0 4% 1.4vw;line-height:1}
+h1 span{display:block;font-size:14vw;white-space:nowrap;letter-spacing:-.055em;transform:scaleX(.97);transform-origin:left}
+strong{display:block;text-align:right;font:800 7.5vw/.9 Manrope;letter-spacing:-.045em;word-spacing:.06em}
+.hero img{display:block;width:100%;height:24vw;object-fit:cover;object-position:center 60%}
+.debut{background:var(--blue);display:grid;grid-template-columns:1.35fr 1fr 1.15fr;gap:4vw;padding:4vw;align-items:center}
+.debut h2{font-size:5.25vw;line-height:.98;margin:0}
+.debut p{border-left:1px solid;padding-left:2vw;font-size:clamp(16px,1.36vw,26px)}
+.debut a{display:flex;justify-content:space-between;border-top:1px solid;padding:9px 0;font-weight:800}
+.debut .micro{margin-bottom:15px}
+.inside{display:grid;grid-template-columns:1fr 1fr;gap:7vw}.inside p{max-width:53ch}.inside a{font-weight:800}
+details,aside{border-top:1px solid}summary{font:2vw var(--serif)}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}
+aside{grid-column:1/-1;display:flex;justify-content:space-between}aside span{font:5vw var(--serif)}
+@media(max-width:780px){h1{padding-block:8vw 5vw}h1 span{white-space:normal;font-size:23vw;line-height:.89}strong{font-size:12vw;margin-top:4vw}.hero img{height:60vw}.debut,.inside{grid-template-columns:1fr;padding:36px 5%;gap:24px}.inside{padding-inline:0}.debut h2{font-size:13vw}.debut p{border:0;padding:0;margin:0}summary{font-size:24px}aside{font-size:12px}aside span{display:block;font-size:10vw}}
+</style>
+

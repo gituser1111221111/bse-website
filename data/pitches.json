@@ -1,9 +1,66 @@
-{"_note":"ALL PLACEHOLDER. Replace with real completed pitches. 'industry' must match a group id in groups.json.",
- "pitches":[
-  {"ticker":"AAAA","company":"Placeholder Industrial Co.","industry":"industrials","date":"2025-09","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
-  {"ticker":"BBBB","company":"Placeholder Staples Co.","industry":"consumer-staples","date":"2025-10","rec":"Hold","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
-  {"ticker":"CCCC","company":"Placeholder Tech Co.","industry":"technology","date":"2025-10","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
-  {"ticker":"DDDD","company":"Placeholder Energy Co.","industry":"energy-utilities","date":"2025-11","rec":"Sell","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
-  {"ticker":"EEEE","company":"Placeholder Health Co.","industry":"healthcare","date":"2025-11","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""},
-  {"ticker":"FFFF","company":"Placeholder Sixth-Group Co.","industry":"group-6","date":"2025-12","rec":"Buy","presenter":"Placeholder Member","summary":"Placeholder pitch summary.","link":""}
- ]}
+{
+  "_note": "ALL PLACEHOLDER. Replace with real completed pitches. 'industry' must match a group id in groups.json.",
+  "pitches": [
+    {
+      "ticker": "AAAA",
+      "company": "Sample Industrial Co.",
+      "industry": "industrials",
+      "date": "2025-09",
+      "rec": "Buy",
+      "presenter": "Sample analyst 1",
+      "summary": "Can higher order volumes offset rising material costs?",
+      "link": ""
+    },
+    {
+      "ticker": "BBBB",
+      "company": "Sample Staples Co.",
+      "industry": "consumer-staples",
+      "date": "2025-10",
+      "rec": "Hold",
+      "presenter": "Sample analyst 2",
+      "summary": "How much can the company raise prices before shoppers switch brands?",
+      "link": ""
+    },
+    {
+      "ticker": "CCCC",
+      "company": "Sample Tech Co.",
+      "industry": "technology",
+      "date": "2025-10",
+      "rec": "Buy",
+      "presenter": "Sample analyst 3",
+      "summary": "What does a higher renewal rate mean for future revenue?",
+      "link": ""
+    },
+    {
+      "ticker": "DDDD",
+      "company": "Sample Energy Co.",
+      "industry": "energy-utilities",
+      "date": "2025-11",
+      "rec": "Sell",
+      "presenter": "Sample analyst 4",
+      "summary": "How would a rise in borrowing costs affect planned projects?",
+      "link": ""
+    },
+    {
+      "ticker": "EEEE",
+      "company": "Sample Health Co.",
+      "industry": "healthcare",
+      "date": "2025-11",
+      "rec": "Buy",
+      "presenter": "Sample analyst 5",
+      "summary": "What share of revenue depends on a single product?",
+      "link": ""
+    },
+    {
+      "ticker": "FFFF",
+      "company": "Sample Diversified Co.",
+      "industry": "group-6",
+      "date": "2025-12",
+      "rec": "Buy",
+      "presenter": "Sample analyst 6",
+      "summary": "Which division contributes the most to cash flow?",
+      "link": ""
+    }
+  ],
+  "placeholder": true
+}

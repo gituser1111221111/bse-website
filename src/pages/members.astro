@@ -1,0 +1,62 @@
+---
+import Layout from '../layouts/Layout.astro'
+import data from '../../data/groups.json'
+import roster from '../../data/members.json'
+import library from '../../data/pitches.json'
+import portfolio from '../../data/holdings.json'
+
+type Member = { name: string, group?: string, role?: string }
+const members: Member[] = roster.members
+const assigned = (member: Member) => member.group ?? data.groups.find(g => g.members.some(m => m.name === member.name))?.id
+const pending = members.filter(m => !assigned(m))
+---
+<Layout title={data.heading}>
+  <div class="wrap directory">
+    <h1>{data.heading}</h1>
+    {data.placeholder && <p class="notice">{data.notice}</p>}
+    <nav aria-label={data.heading}>
+      {data.groups.map(group => <a href={'#'+group.id}>{group.name}</a>)}
+    </nav>
+    {data.groups.map(group => (
+      <section id={group.id}>
+        <header>
+          <h2>{group.name}</h2>
+          <p>{group.blurb}</p>
+        </header>
+        <div>
+          <h3>{data.placeholder ? data.sample : data.people}</h3>
+          <ul>
+            {members.filter(m => assigned(m) === group.id).map(m => {
+              const role = m.role || group.members.find(row => row.name === m.name)?.role || data.defaultRole
+              return <li>{m.name}{role !== data.defaultRole && <small> · {role}</small>}</li>
+            })}
+          </ul>
+        </div>
+        <div>
+          <h3><a href="/pitches/">{data.pitchTitle} →</a></h3>
+          {library.placeholder && <small>{data.example}</small>}
+          <p>{library.pitches.filter(p => p.industry === group.id).map(p => p.ticker+' · '+p.rec).join(', ') || data.missing}</p>
+          <h3><a href="/holdings/">{data.holdTitle} →</a></h3>
+          <small>{portfolio.placeholder && data.example+' · '}{portfolio.asOf && !portfolio.asOf.includes('PLACEHOLDER') ? data.date+' '+portfolio.asOf : data.pending}</small>
+          <p>{portfolio.holdings.filter(p => p.industry === group.id).map(p => p.ticker).join(', ') || data.missing}</p>
+        </div>
+      </section>
+    ))}
+    {pending.length > 0 && <section><h2>{data.unassigned}</h2><ul>{pending.map(m => <li>{m.name}</li>)}</ul></section>}
+  </div>
+</Layout>
+<style>
+  .directory {padding-block:clamp(3rem,6vw,7rem)}
+  .notice {margin:2rem 0;border-left:4px solid var(--blue);padding:.4em 1rem}
+  nav {display:flex;flex-wrap:wrap;gap:1rem 2rem;margin:2.5rem 0}
+  a {text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:.3em}
+  section {display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:2rem;border-top:1px solid;padding:3rem 0;scroll-margin-top:6rem}
+  section:target {border-color:var(--blue)}
+  h2 {font-size:clamp(2rem,4vw,5rem);margin:0;line-height:1}
+  h3 {font:600 .75rem/1.4 Arial;letter-spacing:.13em;text-transform:uppercase;margin:0 0 .9rem}
+  p {max-width:32ch;line-height:1.5;margin:.8rem 0 1.8rem}
+  ul {list-style:none;margin:0;padding:0}
+  li {line-height:1.8}
+  @media(max-width:850px){section{grid-template-columns:1fr 1fr}header{grid-column:1/-1}header p{margin-bottom:0}}
+  @media(max-width:540px){section{grid-template-columns:1fr}}
+</style>

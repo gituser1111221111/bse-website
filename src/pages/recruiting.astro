@@ -1,0 +1,44 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { recruiting as copy } from '../../data/info.json';
+import { exec } from '../../data/exec.json';
+import site from '../../data/site.json';
+import '../styles/info.css';
+const partner = exec.find(person => person.title === 'Corporate Relations');
+---
+<Layout title={copy.title}>
+  <article class="wrap firm-info">
+    <h1>{copy.title}</h1>
+    <p class="lead">{copy.intro}</p>
+    <section class="split">
+      <h2>{copy.schedule}</h2>
+      <div>
+        <dl>
+          {copy.details.map(([title, text]) => (
+            <div><dt>{title}</dt><dd>{text || copy.pending}</dd></div>
+          ))}
+        </dl>
+        {copy.applicationUrl && <a href={copy.applicationUrl}>{copy.apply}</a>}
+      </div>
+    </section>
+    <section class="ink-panel">
+      <h2>{copy.education}</h2>
+      <div>
+        <p>{copy.program}</p>
+        <a href="/new-member-pitches/">{copy.library}</a>
+      </div>
+    </section>
+    <section class="split" id="contact">
+      <h2>{copy.contact}</h2>
+      <div>
+        {partner && <h3>{partner.name} · {partner.title}</h3>}
+        <p>{copy.partners}</p>
+        <div class="actions">
+          <a href={site.linkedin}>{copy.linkedin}</a>
+          {copy.email && <a href={'mailto:' + copy.email}>{copy.email}</a>}
+          {copy.instagram && <a href={'https://www.instagram.com/' + copy.instagram}>@{copy.instagram}</a>}
+        </div>
+      </div>
+    </section>
+  </article>
+</Layout>

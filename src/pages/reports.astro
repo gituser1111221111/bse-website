@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Research from '../components/Research.astro'
+import labels from '../../data/research.json'
+import {reports} from '../../data/reports.json'
+---
+<Layout title={labels.titles.reports}>
+  <Research section="reports">
+    {reports.map(report=><a class="publication" href={report.url} target="_blank" rel="noopener noreferrer" data-astro-prefetch="false">
+      <span class="meta">{report.category}</span>
+      <div><h2 class="subject">{report.title}</h2>{report.description && <p>{report.description}</p>}</div>
+      <span>{report.date}</span>
+      <span class="meta">{labels.pdf} <b aria-hidden="true">↗</b></span>
+    </a>)}
+  </Research>
+</Layout>
+<style>
+.publication{display:grid;grid-template-columns:16% 1fr auto auto;gap:1rem;align-items:center;border-bottom:1px solid #8888;padding:1.6rem 0;color:inherit;text-decoration:none;transition:background .25s,padding .25s}
+.publication:hover,.publication:focus-visible{background:#158fca16;padding-inline:1rem}
+b{font-size:1.6rem;margin-left:.6rem;vertical-align:middle;font-weight:400}
+@media(max-width:700px){.publication{grid-template-columns:1fr auto;gap:.4rem}.publication div{grid-row:2;grid-column:1/-1}.publication span:last-child{grid-column:2;grid-row:1}}
+@media(prefers-reduced-motion:reduce){.publication{transition:none}}
+</style>

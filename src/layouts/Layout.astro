@@ -1,0 +1,24 @@
+---
+import s from '../../data/site.json'
+import '@fontsource/bodoni-moda/latin-400.css'
+import '@fontsource/bodoni-moda/latin-400-italic.css'
+import '@fontsource/manrope/latin-500.css'
+import '@fontsource/manrope/latin-800.css'
+import '../style.css'
+const {title}=Astro.props
+const links=Object.entries(s.nav)
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title?title+' | ':''}{s.name}</title><link rel="icon" href="/logo.png"/>{s.draft&&<meta name="robots" content="noindex,nofollow"/>}</head>
+<body><a class="skip" href="#main">{s.skip}</a>
+{s.draft&&<div class="bar micro"><span>{s.bar}</span><span>{s.location}</span></div>}
+<header><a class="brand" href="/"><img src="/logo.png" width="61" alt=""/>{s.name}</a>
+<div class="intro micro">{s.intro}</div>
+<nav class="micro">{['about','team','reports','recruiting'].map(k=><a href={'/'+k+'/'}>{s.nav[k]}</a>)}</nav>
+<details id="menu"><summary aria-label={s.menu}><i></i><i></i></summary><div>{links.map(([k,v])=><a href={'/'+k+'/'}>{v} ↗</a>)}</div></details></header>
+<main id="main"><slot/></main>
+<footer><a class="brand" href="/"><img src="/logo.png" width="55" alt=""/>{s.name}</a><nav>{links.map(([k,v])=><a href={'/'+k+'/'}>{v}</a>)}<a href={s.linkedin}>{s.social} ↗</a></nav><p>{s.affiliation}<br/>{s.legal}</p></footer>
+<script>
+const menu=document.querySelector<HTMLDetailsElement>('#menu')!
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary')?.focus()}})
+document.addEventListener('click',e=>{if(!menu.contains(e.target as Node))menu.open=false})
+</script></body></html>

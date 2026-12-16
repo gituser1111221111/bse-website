@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { about as copy } from '../../data/info.json';
+import site from '../../data/site.json';
+import '../styles/info.css';
+---
+<Layout title={copy.title}>
+  <article class="wrap firm-info">
+    <h1>{copy.title}</h1>
+    <p class="lead">{copy.intro}</p>
+    <section class="ink-panel">
+      <h2>{site.tagline}</h2>
+      <p>{copy.mission}</p>
+    </section>
+    <section class="split">
+      <h2>{copy.process}</h2>
+      <div>
+        {copy.steps.map(([title, text]) => (
+          <div class="step">
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </div>
+        ))}
+        <div class="actions">
+          <a href="/members/">{copy.groups}</a>
+          <a href="/pitches/">{copy.pitches}</a>
+        </div>
+      </div>
+    </section>
+  </article>
+</Layout>

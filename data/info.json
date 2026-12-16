@@ -1,0 +1,37 @@
+{
+  "about": {
+    "title": "About the firm",
+    "intro": "Miami University students manage Blue Sapphire Equities through the Gamma Chi chapter of Alpha Kappa Psi. Since the firm’s return in 2020, members have worked together to decide which companies belong in the portfolio.",
+    "mission": "A first-year member who spots a flaw in a pitch has a reason to speak up, even if everyone else agrees with the presenter. We want to find the risks we’ve missed while there’s still time to change our minds.",
+    "process": "How we decide",
+    "steps": [
+      ["Industry research", "Each team follows a particular industry. Members compare companies, study their financial statements and build a case for an investment."],
+      ["Weekly meetings", "The team presents its pitch to the firm. Members question the assumptions behind the numbers. What if sales slow down? How much growth does the current price already assume?"],
+      ["The vote", "After the discussion, members vote to buy, sell or hold. The industry team brings the recommendation. The full firm makes the decision."]
+    ],
+    "groups": "Meet the industry teams",
+    "pitches": "Explore stock pitches"
+  },
+  "recruiting": {
+    "title": "Recruiting",
+    "intro": "Interested in managing a portfolio with other Miami University students? Blue Sapphire Equities is part of the Gamma Chi chapter of Alpha Kappa Psi.",
+    "education": "Your first pitch",
+    "program": "New member education ends with a stock pitch of your own. You’ll study a company, weigh the risks and explain why you think the firm should buy, sell or hold the stock.",
+    "library": "Browse new member pitches",
+    "schedule": "How to join",
+    "pending": "Details to come",
+    "details": [
+      ["Eligibility", ""],
+      ["Recruitment timeline", ""],
+      ["Information sessions", ""],
+      ["Application steps", ""]
+    ],
+    "apply": "Apply",
+    "applicationUrl": "",
+    "contact": "Get in touch",
+    "partners": "Alumni, prospective speakers and partners can reach out through the firm’s LinkedIn page and ask for our corporate relations lead.",
+    "linkedin": "BSE on LinkedIn",
+    "email": "",
+    "instagram": ""
+  }
+}

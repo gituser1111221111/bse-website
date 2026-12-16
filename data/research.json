@@ -1,0 +1,39 @@
+{
+  "titles": {
+    "reports": "Reports",
+    "pitches": "Stock pitches",
+    "new-member-pitches": "New member pitches",
+    "holdings": "Holdings"
+  },
+  "descriptions": {
+    "reports": "Semester reviews and studies of the forces shaping companies, industries and markets.",
+    "pitches": "Industry teams present their investment cases to the full membership for a buy, hold or sell vote.",
+    "new-member-pitches": "Each new member completes a stock pitch. Explore the skills behind each class’s work.",
+    "holdings": "Portfolio positions by industry, with each company’s share of the portfolio."
+  },
+  "samples": {
+    "pitches": "Sample data. These examples illustrate the pitch format and do not represent BSE recommendations.",
+    "new-member-pitches": "Sample data. Class details and pitches are illustrative.",
+    "holdings": "Sample data. Actual portfolio positions and weights are pending."
+  },
+  "navigation": "Research",
+  "industry": "Industry",
+  "all": "All industries",
+  "rating": "Recommendation",
+  "ratings": [
+    "Buy",
+    "Hold",
+    "Sell"
+  ],
+  "any": "All recommendations",
+  "empty": "No pitches match these filters.",
+  "clear": "Reset filters",
+  "deck": "Open pitch",
+  "asOf": "As of",
+  "weight": "Weight",
+  "entry": "Entry",
+  "ticker": "Ticker",
+  "company": "Company",
+  "pdf": "PDF",
+  "pending": "TBD"
+}

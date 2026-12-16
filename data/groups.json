@@ -1,293 +1,306 @@
 {
- "_note": "PLACEHOLDER group assignments: members were dealt round-robin only so the layout has content. Replace with real assignments.",
- "groups": [
-  {
-   "id": "industrials",
-   "name": "Industrials",
-   "confirmed": true,
-   "blurb": "PLACEHOLDER: one-sentence description of this industry group.",
-   "members": [
+  "_note": "PLACEHOLDER group assignments: members were dealt round-robin only so the layout has content. Replace with real assignments.",
+  "groups": [
     {
-     "name": "Abby Stroh",
-     "partialName": false,
-     "role": "Member"
+      "id": "industrials",
+      "name": "Industrials",
+      "confirmed": true,
+      "blurb": "Machinery, transport and the businesses behind global supply chains.",
+      "members": [
+        {
+          "name": "Abby Stroh",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Camille Townswick",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Cooper Bohn",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Ethan Sweat",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Ian Wolny",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Kayla Hulswitt",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Natalie Symmes",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Sean OBryan",
+          "partialName": false,
+          "role": "Member"
+        }
+      ]
     },
     {
-     "name": "Camille Townswick",
-     "partialName": false,
-     "role": "Member"
+      "id": "consumer-staples",
+      "name": "Consumer Staples",
+      "confirmed": true,
+      "blurb": "Food, household goods and the brands people buy every week.",
+      "members": [
+        {
+          "name": "Andrew Fink",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Caroline Stanwood",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Dean",
+          "partialName": true,
+          "role": "Member"
+        },
+        {
+          "name": "Garrett Rupert",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Irelyn K",
+          "partialName": true,
+          "role": "Member"
+        },
+        {
+          "name": "Lilly",
+          "partialName": true,
+          "role": "Member"
+        },
+        {
+          "name": "Noah Normington-Slay",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Steven Favazzo",
+          "partialName": false,
+          "role": "Member"
+        }
+      ]
     },
     {
-     "name": "Cooper Bohn",
-     "partialName": false,
-     "role": "Member"
+      "id": "technology",
+      "name": "Technology",
+      "confirmed": true,
+      "blurb": "Software, semiconductors and the infrastructure behind digital services.",
+      "members": [
+        {
+          "name": "Angie Filice",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Charlie Rutherford",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Dominic Hudson",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Günther Krieg",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "James Brenka",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Michael LaSusa",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Oliver Golden",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Tenley Wilkins",
+          "partialName": false,
+          "role": "Member"
+        }
+      ]
     },
     {
-     "name": "Ethan Sweat",
-     "partialName": false,
-     "role": "Member"
+      "id": "energy-utilities",
+      "name": "Energy & Utilities",
+      "confirmed": true,
+      "blurb": "Energy producers, power networks and regulated utilities.",
+      "members": [
+        {
+          "name": "Audra McBride",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Chase Andrews",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Ella Freeman",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Hadleigh Schmittel",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Joey DiTullio",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Michael Layton",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Pierce Marchese",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Vivian Heegan",
+          "partialName": false,
+          "role": "Member"
+        }
+      ]
     },
     {
-     "name": "Ian Wolny",
-     "partialName": false,
-     "role": "Member"
+      "id": "healthcare",
+      "name": "Healthcare",
+      "confirmed": true,
+      "blurb": "Drug developers, medical device makers and care providers.",
+      "members": [
+        {
+          "name": "Billy Collins",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Chase Brewer",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Ethan Bjork",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Hudson Moore",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Jonah Mikolay",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Michael Rose",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Rachel",
+          "partialName": true,
+          "role": "Member"
+        },
+        {
+          "name": "Will DeClerck",
+          "partialName": false,
+          "role": "Member"
+        }
+      ]
     },
     {
-     "name": "Kayla Hulswitt",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Natalie Symmes",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Sean OBryan",
-     "partialName": false,
-     "role": "Member"
+      "id": "group-6",
+      "name": "TBD",
+      "confirmed": false,
+      "blurb": "The sixth industry group will be announced once confirmed.",
+      "members": [
+        {
+          "name": "Brody McSwords",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Colten B",
+          "partialName": true,
+          "role": "Member"
+        },
+        {
+          "name": "Ethan Etzler",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Ian Kolencik",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Josh Molina",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Michael Stoll",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Sarah Shelly",
+          "partialName": false,
+          "role": "Member"
+        },
+        {
+          "name": "Will Yoder",
+          "partialName": false,
+          "role": "Member"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "consumer-staples",
-   "name": "Consumer Staples",
-   "confirmed": true,
-   "blurb": "PLACEHOLDER: one-sentence description of this industry group.",
-   "members": [
-    {
-     "name": "Andrew Fink",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Caroline Stanwood",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Dean",
-     "partialName": true,
-     "role": "Member"
-    },
-    {
-     "name": "Garrett Rupert",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Irelyn K",
-     "partialName": true,
-     "role": "Member"
-    },
-    {
-     "name": "Lilly",
-     "partialName": true,
-     "role": "Member"
-    },
-    {
-     "name": "Noah Normington-Slay",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Steven Favazzo",
-     "partialName": false,
-     "role": "Member"
-    }
-   ]
-  },
-  {
-   "id": "technology",
-   "name": "Technology",
-   "confirmed": true,
-   "blurb": "PLACEHOLDER: one-sentence description of this industry group.",
-   "members": [
-    {
-     "name": "Angie Filice",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Charlie Rutherford",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Dominic Hudson",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "G\u00fcnther Krieg",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "James Brenka",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Michael LaSusa",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Oliver Golden",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Tenley Wilkins",
-     "partialName": false,
-     "role": "Member"
-    }
-   ]
-  },
-  {
-   "id": "energy-utilities",
-   "name": "Energy & Utilities",
-   "confirmed": true,
-   "blurb": "PLACEHOLDER: one-sentence description of this industry group.",
-   "members": [
-    {
-     "name": "Audra McBride",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Chase Andrews",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Ella Freeman",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Hadleigh Schmittel",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Joey DiTullio",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Michael Layton",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Pierce Marchese",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Vivian Heegan",
-     "partialName": false,
-     "role": "Member"
-    }
-   ]
-  },
-  {
-   "id": "healthcare",
-   "name": "Healthcare",
-   "confirmed": true,
-   "blurb": "PLACEHOLDER: one-sentence description of this industry group.",
-   "members": [
-    {
-     "name": "Billy Collins",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Chase Brewer",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Ethan Bjork",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Hudson Moore",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Jonah Mikolay",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Michael Rose",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Rachel",
-     "partialName": true,
-     "role": "Member"
-    },
-    {
-     "name": "Will DeClerck",
-     "partialName": false,
-     "role": "Member"
-    }
-   ]
-  },
-  {
-   "id": "group-6",
-   "name": "Sixth group (name TBD)",
-   "confirmed": false,
-   "blurb": "PLACEHOLDER: one-sentence description of this industry group.",
-   "members": [
-    {
-     "name": "Brody McSwords",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Colten B",
-     "partialName": true,
-     "role": "Member"
-    },
-    {
-     "name": "Ethan Etzler",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Ian Kolencik",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Josh Molina",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Michael Stoll",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Sarah Shelly",
-     "partialName": false,
-     "role": "Member"
-    },
-    {
-     "name": "Will Yoder",
-     "partialName": false,
-     "role": "Member"
-    }
-   ]
-  }
- ]
+  ],
+  "placeholder": true,
+  "heading": "Industry teams",
+  "notice": "Assignments pending. The roster is current, but the groupings below are examples.",
+  "sample": "Sample assignments",
+  "people": "Members",
+  "pitchTitle": "Stock pitches",
+  "holdTitle": "Holdings",
+  "missing": "None listed",
+  "example": "Sample data",
+  "date": "As of",
+  "pending": "Date pending",
+  "unassigned": "Awaiting assignment",
+  "defaultRole": "Member"
 }

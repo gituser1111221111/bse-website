@@ -1,0 +1,22 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Research from '../components/Research.astro'
+import Pitch from '../components/Pitch.astro'
+import l from '../../data/research.json'
+import data from '../../data/new-member-pitches.json'
+const classes=new Map<string,typeof data.pitches>()
+for(const pitch of data.pitches){
+  const term=(pitch as {class?:string}).class || data.class
+  if(!classes.has(term)) classes.set(term,[])
+  classes.get(term)!.push(pitch)
+}
+---
+<Layout title={l.titles['new-member-pitches']}>
+  <Research section="new-member-pitches" sample={data.placeholder}>
+    {Array.from(classes,([term,pitches])=><section>
+      <h2>{term}</h2>
+      {pitches.map(pitch=><Pitch pitch={pitch}/>)}
+    </section>)}
+  </Research>
+</Layout>
+<style>section{margin-block:3rem}h2{font-size:clamp(2rem,4vw,4rem);margin-bottom:1rem}</style>

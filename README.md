@@ -1,8 +1,7 @@
-# Blue Sapphire Equities website
+# Blue Sapphire Equities
 
-Static site, no build step, no backend. Deploy on Vercel as-is (framework: Other, no build command, output = repo root).
+Use Node 24, npm ci, npm run dev. Run npm run build to validate industry IDs and produce dist/.
 
-- Content: `data/*.json` (members/groups, pitches, new-member pitches, holdings, exec, reports, site text). Edit these, not the HTML.
-- Look: `css/theme.css` (colors, fonts, radius) and `css/style.css` (layout).
-- Everything marked PLACEHOLDER is fake and must be replaced before launch.
-- Preview locally: `python3 -m http.server` then open http://localhost:8000
+Edit data/*.json. Keep sample flags until the corresponding records are verified. Replace temporary report URLs with /reports/filename.pdf after placing files in public/reports. Executive images live in public/team. The seminar illustration was generated for the draft and can be replaced in src/seminar.png.
+
+The draft flag in data/site.json controls the banner, robots.txt and robots meta together. Keep it enabled for previews. Deploy only to a Vercel preview branch.

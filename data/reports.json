@@ -1,10 +1,60 @@
-{"reports":[
- {"title":"Spring '24 Semester Report","url":"https://www.bluesapphireequities.com/s/BSESpring24Report.pdf"},
- {"title":"Fall '24 Semester Report","url":"https://www.bluesapphireequities.com/s/BSEF24SemesterReport.pdf"},
- {"title":"China's Real Estate Growth Report","url":"https://www.bluesapphireequities.com/s/BSE-China-Market-Report.pdf"},
- {"title":"Presidential Policy Report","url":"https://www.bluesapphireequities.com/s/BSE-Presedenital-Policy-Report.pdf"},
- {"title":"Monetary Policy Impact Report","url":"https://www.bluesapphireequities.com/s/Balancing-Inflation-and-Growth-US-and-Cross-Border-Monetary-Policy-Insights.pdf"},
- {"title":"Presidential Market Impact Report","url":"https://www.bluesapphireequities.com/s/BSEPresidentialCandidateReport.pdf"},
- {"title":"AI Market Report","url":"https://www.bluesapphireequities.com/s/Artificial-Intelligence-Repoort.pdf"},
- {"title":"EV Market Report","url":"https://www.bluesapphireequities.com/s/Electric-Vehicles-Report.pdf"}
-]}
+{
+  "reports": [
+    {
+      "title": "Spring '24 Semester Report",
+      "url": "https://www.bluesapphireequities.com/s/BSESpring24Report.pdf",
+      "date": "",
+      "description": "",
+      "category": "Semester"
+    },
+    {
+      "title": "Fall '24 Semester Report",
+      "url": "https://www.bluesapphireequities.com/s/BSEF24SemesterReport.pdf",
+      "date": "",
+      "description": "",
+      "category": "Semester"
+    },
+    {
+      "title": "China's Real Estate Growth Report",
+      "url": "https://www.bluesapphireequities.com/s/BSE-China-Market-Report.pdf",
+      "date": "",
+      "description": "",
+      "category": "Markets"
+    },
+    {
+      "title": "Presidential Policy Report",
+      "url": "https://www.bluesapphireequities.com/s/BSE-Presedenital-Policy-Report.pdf",
+      "date": "",
+      "description": "",
+      "category": "Policy"
+    },
+    {
+      "title": "Monetary Policy Impact Report",
+      "url": "https://www.bluesapphireequities.com/s/Balancing-Inflation-and-Growth-US-and-Cross-Border-Monetary-Policy-Insights.pdf",
+      "date": "",
+      "description": "",
+      "category": "Policy"
+    },
+    {
+      "title": "Presidential Market Impact Report",
+      "url": "https://www.bluesapphireequities.com/s/BSEPresidentialCandidateReport.pdf",
+      "date": "",
+      "description": "",
+      "category": "Policy"
+    },
+    {
+      "title": "AI Market Report",
+      "url": "https://www.bluesapphireequities.com/s/Artificial-Intelligence-Repoort.pdf",
+      "date": "",
+      "description": "",
+      "category": "Markets"
+    },
+    {
+      "title": "EV Market Report",
+      "url": "https://www.bluesapphireequities.com/s/Electric-Vehicles-Report.pdf",
+      "date": "",
+      "description": "",
+      "category": "Markets"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+.firm-info {
+  padding-block: clamp(3rem, 7vw, 7rem);
+}
+.firm-info p {
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
+  line-height: 1.55;
+  margin: 0;
+  max-width: 58ch;
+}
+.firm-info .lead {
+  font: 400 clamp(1.45rem, 2.6vw, 2.8rem)/1.18 Georgia, serif;
+  letter-spacing: -.03em;
+  max-width: 45ch;
+  margin: 2rem 0 clamp(3rem, 6vw, 6rem);
+}
+.firm-info section {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 2rem 5vw;
+  padding-block: clamp(2.6rem, 5vw, 5rem);
+}
+.firm-info section:last-child { padding-bottom: 0 }
+.firm-info .ink-panel {
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+  background: var(--ink);
+  color: var(--paper);
+  align-items: center;
+  border-top: 5px solid var(--blue);
+}
+.firm-info h2 {
+  color: inherit;
+  font-size: clamp(2.4rem, 4.6vw, 5rem);
+  margin: 0;
+  line-height: 1;
+}
+.firm-info .ink-panel h2 { font-style: italic }
+.firm-info h3 {
+  font: 500 clamp(1.4rem, 2vw, 2.25rem)/1.15 Georgia, serif;
+  letter-spacing: -.025em;
+  margin: 0 0 .75rem;
+}
+.firm-info .step + .step {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #858990;
+}
+.firm-info .actions { display: flex; flex-wrap: wrap; gap: 0 2rem }
+.firm-info a {
+  color: inherit;
+  display: inline-block;
+  margin-top: 1.5rem;
+  text-decoration: underline var(--blue) 2px;
+  text-underline-offset: .38em;
+  padding-bottom: .5rem;
+}
+.firm-info a:hover { text-decoration-color: currentColor }
+.firm-info dl { margin: 0; border-top: 1px solid }
+.firm-info dl div {
+  border-bottom: 1px solid #858990;
+  display: flex;
+  gap: .6rem 1.5rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-block: 1.1rem;
+}
+.firm-info dd { margin: 0; font-style: italic }
+@media (max-width: 760px) {
+  .firm-info section { grid-template-columns: 1fr }
+}

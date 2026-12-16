@@ -1,0 +1,18 @@
+---
+import {groups} from '../../data/groups.json'
+import l from '../../data/research.json'
+import type firm from '../../data/pitches.json'
+import type student from '../../data/new-member-pitches.json'
+interface Props {pitch: typeof firm.pitches[number] | typeof student.pitches[number]}
+const {pitch:p}=Astro.props
+const group=groups.find(g=>g.id===p.industry)
+---
+<article class="record" data-industry={p.industry} data-rec={p.rec}>
+  <span class="meta">{p.ticker}</span>
+  <h3 class="subject">{p.company}</h3>
+  <span>{group?.confirmed?group.name:l.pending}</span>
+  <strong class="meta">{p.rec}</strong>
+  <p>{'presenter' in p ? <>{p.presenter} · <time datetime={p.date}>{p.date}</time></> : p.member}</p>
+  <p>{'summary' in p?p.summary:p.takeaway}</p>
+  {p.link && <p><a href={p.link}>{l.deck} ↗</a></p>}
+</article>
