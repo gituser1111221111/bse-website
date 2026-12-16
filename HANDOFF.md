@@ -1,6 +1,8 @@
 # Blue Sapphire Equities website: rebuild handoff (Astro)
 
-This is a content and functional brief for rebuilding the BSE website in Astro. It says what the site needs. It does not say how the site should look. The current site in this repo is a throwaway draft: reuse its data files, not its layout or styling.
+This is a content and functional brief for building the BSE website in Astro. It says what the site needs and nothing about how it should look.
+
+**Imagine the design from scratch. Do not reference or reuse any existing code, styling, or layout in this repo.** Only the data files in `data/` and the images in `assets/` are inputs. Full creative freedom on structure, look, and feel.
 
 ## What BSE is
 
@@ -22,7 +24,7 @@ Blue Sapphire Equities (BSE) is Miami University's student-managed equity portfo
 - Short about and mission text (draft copy in `data/site.json`).
 - The four things BSE does: weekly meetings, industry teams, new member education, report generation (copy in `site.json`).
 - A few facts: founded 2020, number of industry groups, performance claim (see open questions).
-- Clear paths to Recruiting, Reports, and Team.
+- Ways to reach Recruiting, Reports, and Team.
 
 ### 2. About
 - Mission and the meaning of "Raise voices, not hands".
@@ -42,12 +44,12 @@ Six people, in this order, from `data/exec.json`:
 | Jacksen Bice | Corporate Relations |
 | Zach Shawberry | New Member Education |
 
-- Real headshots are in `assets/team/` (one per person). If a photo fails to load, show a clean fallback (initials), never a broken image.
+- Real headshots are in `assets/team/` (one per person). If a photo fails to load, handle it gracefully, never show a broken image.
 - Each person can have an optional short bio and LinkedIn link. None is written yet, so leave the fields empty and hide them when empty.
 
 ### 4. Members, by industry group
-- The full roster is **48 members** (`data/members.json`). Some entries have `partialName: true`, meaning the last name is still missing. Show them as given.
-- Members are shown grouped by industry team. Group assignments in `data/groups.json` are **placeholders** (dealt round-robin to fill the layout). Do not present them as real. Keep the placeholder flag in the data, and have the page show a visible "assignments pending" note while the flag is set.
+- The full roster is **48 members** (`data/members.json`). Some entries have `partialName: true`, meaning the last name is still missing. List them as given.
+- Members are shown grouped by industry team. Group assignments in `data/groups.json` are **placeholders** (dealt round-robin as sample data). Do not present them as real. Keep the placeholder flag in the data, and have the page show a visible "assignments pending" note while the flag is set.
 - Groups confirmed on the current public site: **Industrials, Consumer Staples, Technology, Energy & Utilities, Healthcare**. The sixth group is unknown (see open questions). Show it as "TBD" until named.
 - Each group has a one-sentence description (placeholder text now) and its member list. Each group page or section should also show that group's pitches and holdings, filtered by `industry` id.
 - A member has a name and an optional role (default "Member"). Optional later: graduation year, major, LinkedIn.
