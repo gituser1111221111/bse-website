@@ -102,7 +102,7 @@ Each entry needs a title, a link, and ideally a date and one-line description (n
 ## Open questions for Ryan
 
 1. **Sixth industry group.** The current public site lists five (Industrials, Consumer Staples, Technology, Energy & Utilities, Healthcare). Ryan believes there are six. What is the sixth?
-2. **Real group assignments.** Which of the 48 members are in which group? Who leads each group? Also the 4 or so members whose last names are missing.
+2. **Real group assignments.** Which of the 48 members are in which group? Who leads each group? Also the 5 members whose last names are still missing.
 3. **Real pitches.** The firm's actual completed pitches (ticker, date, recommendation, presenter, deck link).
 4. **Real holdings.** Current positions, weights, entry data, and the as-of date. Also whether holdings should be public at all.
 5. **New member pitches.** Which class, and whether new members have agreed to have their pitch published.
